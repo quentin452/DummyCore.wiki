@@ -1,0 +1,1 @@
+-Fix Nullexception from onDescrAdded
